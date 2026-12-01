@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://harsh1tsh.github.io/"><img src="https://img.shields.io/badge/Portfolio-harsh1tsh.github.io-ECE9E2?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio: harsh1tsh.github.io" /></a>
   <a href="https://www.linkedin.com/in/harshit-sharma-6b883a193/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/Heptaa/"><img src="https://img.shields.io/badge/LeetCode-546%20solved%20%C2%B7%20peak%201955-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode: 546 solved, peak rating 1955" /></a>
   <a href="mailto:hepta1000@gmail.com"><img src="https://img.shields.io/badge/Email-me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -19,6 +20,7 @@ I build full-stack and applied-ML products from end to end: **Python/FastAPI** a
 - 🎓 Dual degree (B.Tech + M.Tech) in Computer Science, **NIT Hamirpur**
 - 🐫 Previously community ambassador at **[CAMEL-AI](https://github.com/camel-ai/camel)** (multi-agent systems, MCP servers)
 - 🎧 Currently building **[Unmix](https://github.com/Harsh1tSh/unmix)**, below
+- 🌐 All my work in one place: **[harsh1tsh.github.io](https://harsh1tsh.github.io/)**
 
 ---
 
@@ -41,6 +43,28 @@ I build full-stack and applied-ML products from end to end: **Python/FastAPI** a
 
 ---
 
+## 🌐 Portfolio
+
+**One signal, seven sources.** My portfolio opens on Unmix's particle sphere; as you scroll it splits into one coloured source per project, each opening into a close-up, and merges back together at the end.
+
+<p align="center">
+  <a href="https://harsh1tsh.github.io/">
+    <img src="assets/portfolio/hero.webp" alt="Portfolio hero: my name in large serif caps above a white particle sphere" width="85%" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://harsh1tsh.github.io/"><img src="assets/portfolio/sources.webp" alt="The sphere split into seven coloured sources around the about text" width="42%" /></a>
+  &nbsp;
+  <a href="https://harsh1tsh.github.io/"><img src="assets/portfolio/close.webp" alt="A project close-up: DataVisual's canvas beside its description" width="42%" /></a>
+</p>
+
+- **Built with:** Vite, Three.js (custom particle shaders), GSAP ScrollTrigger and Lenis smooth scroll; deployed on GitHub Pages
+- **Details:** a sideways pinned close-up section, cursor-following previews in the work index, and a light "invert" mode; everything rests under reduced motion
+
+<p align="center"><a href="https://harsh1tsh.github.io/"><b>→ harsh1tsh.github.io</b></a> · <a href="https://github.com/Harsh1tSh/Harsh1tSh.github.io">source</a></p>
+
+---
+
 ## 🛠️ More things I've built
 
 | Project | What it is | Built with |
@@ -48,8 +72,6 @@ I build full-stack and applied-ML products from end to end: **Python/FastAPI** a
 | **[DataVisual](https://github.com/Harsh1tSh/datavisual)** · [live](https://harsh1tsh.github.io/datavisual/) | Design a database schema on a canvas and get versioned migration files for Supabase, PostgreSQL, MySQL and SQLite, each following that database's own rules. Imports existing migrations or SQL dumps, runs fully in the browser and never touches a live database. | JavaScript (no framework), SVG, PWA, PGlite, Playwright |
 | **LyricLight** *(private for now)* | One photo + a song → a lyric video where the words sit behind the person and their light falls on the scene. Segmentation and depth models, WebGL compositing, H.264 encoded in the browser. | Python, FastAPI, BiRefNet, Depth Anything V2, React, WebGL, WebCodecs |
 | **[Sky Skirmish](https://github.com/Harsh1tSh/sky-skirmish)** | A browser jetpack shooter with 4 modes, 12 weapons and bots, where every sprite and sound is generated in code: no asset files at all. | TypeScript, Vite |
-| **[AI Project Planner](https://github.com/Harsh1tSh/AI-Project-Planner)** | A team of AI agents that turns a project idea into a technical architecture and a timeline. | Python, CAMEL-AI, Mistral, Streamlit |
-| **[AutoMax](https://github.com/Harsh1tSh/Django_app)** | Full-stack car marketplace with token auth, role-based permissions and filtered search. | Django REST, React, PostgreSQL |
 
 ## 🌱 Open source
 
